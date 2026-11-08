@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  Estudiante de Ingeniería en Informática y Telecomunicaciones (Duoc UC) 🇨🇱
+  Estudiante de Ingeniería en Informática y Telecomunicaciones 🇨🇱
 </p>
 
 ---

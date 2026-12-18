@@ -29,7 +29,7 @@
 
 ## 👨‍💻 Sobre mí | About Me
 
-Soy estudiante de **Ingeniería en Informática en Duoc UC, Chile 🇨🇱**, apasionado por el desarrollo de software, la inteligencia artificial y la innovación tecnológica.
+Soy estudiante de **Ingeniería en Informática Chile 🇨🇱**, apasionado por el desarrollo de software, la inteligencia artificial y la innovación tecnológica.
 
 Me interesa diseñar y construir soluciones funcionales, escalables y eficientes, integrando diferentes tecnologías para resolver problemas reales.
 
